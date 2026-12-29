@@ -1,0 +1,10 @@
+- [Python 시간표](https://docs.google.com/spreadsheets/d/1XxezdyeD7GICwPJqOTVLH9jUA2YhwleBLSj5TVZgWXg/edit?usp=sharing) <br><br>
+- Python 구글 슬라이드
+  - [수업 자료 구글 슬라이드 01](https://docs.google.com/presentation/d/13TaPbMHJ3aSgyoLwxPcrDKDMhtfVxrlhuNLDiTHXgnY/edit?usp=sharing) <br>
+  - [수업 자료 구글 슬라이드 02](https://docs.google.com/presentation/d/1Wtsi1mm3XxA7o7y_0PC7DYh0lmsgn1EaZAqLFI-bGSM/edit?usp=sharing) <br><br>
+- 환경설치 및 설정
+  - [파이썬 & Jupyter lab 설치 및 설정](https://docs.google.com/presentation/d/1BHTbDafscZyyuZWpucxyGFqwmqILhZpYg7hD1FBG-x0/edit?usp=sharing) <br><br>
+- GIT Hub 및 기술 스펙
+  - [아이디 공유](https://docs.google.com/spreadsheets/d/1rVdBVqej4Ilpn4EWhCZ_2pyvxXtANcL-hwag5Xf3y6g/edit?usp=sharing) <br><br>
+- 파이썬 공부 - 문제 풀기
+   - [Python 300제](https://wikidocs.net/7014) <br><br>
